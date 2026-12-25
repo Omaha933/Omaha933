@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hey, I'm Omaha933
 
-<!--
-**Omaha933/Omaha933** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mobile developer · Dutch native, Romanian speaker
 
-Here are some ideas to get you started:
+Morning, I'm an Android developer. Native Vietnamese, learning Czech. Enjoys writing PHP. Into self-hosting.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Things I build with:** `Rust` · `Rust & Linux` · `TypeScript & Next.js` · `Python & SQL` · `TypeScript & React` · `Python & PyTorch` · `Go & PostgreSQL`
+
+**Off-screen:** Loves mechanical keyboards. Happiest with a coffee and a blank page.
+
+**Spoken languages:** Speaks Catalan, German & a bit of Portuguese
+
+**Who am I:** Mobile developer · C++ & Python.
+
+Always happy to talk shop.
+
+---
+
+_First, solve the problem. Then, write the code. — John Johnson_
